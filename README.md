@@ -92,3 +92,36 @@ job-matching-platform/
 │ └── enterprise.json
 ├── match/ # 匹配结果页
 └── chat/ # 聊天页
+
+## API 接口
+
+| 方法 | 路径 | 说明 |
+|------|------|------|
+| POST | /api/auth/login | 用户登录 |
+| POST | /api/auth/register | 用户注册 |
+| GET | /api/enterprise/profile | 获取企业信息 |
+| POST | /api/enterprise/profile | 提交企业信息 |
+| POST | /api/enterprise/jobs | 发布岗位 |
+| GET | /api/enterprise/jobs | 获取岗位列表 |
+| GET | /api/seeker/profile | 获取求职者信息 |
+| POST | /api/seeker/profile | 提交简历 |
+| POST | /api/matching/trigger | 触发匹配 |
+| GET | /api/matching/results | 获取匹配结果 |
+| POST | /api/dialogue/chat | 对话服务 |
+| WS | /ws | WebSocket 实时推送 |
+
+## 当前进度
+
+- [x] 后端核心架构搭建完成
+- [x] 5 个 AI Agent 开发完成（企业验证、岗位分析、求职者评估、双向匹配、对话服务）
+- [x] 数据库模型设计完成
+- [x] API 路由开发完成
+- [x] WebSocket 实时通信开发完成
+- [x] 微信小程序前端页面开发中（首页、求职者端、企业端已完成）
+- [ ] 匹配结果页与聊天页开发
+- [ ] MiMo API 接入与联调测试
+- [ ] 部署上线
+
+## 许可证
+
+MIT
